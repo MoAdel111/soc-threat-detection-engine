@@ -41,7 +41,7 @@ A Python-based multi-source SOC log analysis platform that detects suspicious ac
 - Ransomware indicators
 - Defender tampering
 
-
+---
 
 ## Sample Report
 
