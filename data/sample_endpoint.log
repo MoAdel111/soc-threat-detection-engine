@@ -1,0 +1,7 @@
+2026-04-26 12:01:10 HOST-01 powershell.exe -EncodedCommand SQBFAFgA
+2026-04-26 12:02:22 HOST-01 cmd.exe whoami /priv
+2026-04-26 12:03:40 HOST-02 powershell.exe Invoke-Mimikatz
+2026-04-26 12:04:55 HOST-03 reg.exe add HKLM\Software\Microsoft\Windows\CurrentVersion\Run
+2026-04-26 12:05:30 HOST-04 vssadmin.exe Delete Shadows /All /Quiet
+2026-04-26 12:06:15 HOST-04 cipher.exe /w:C:\
+2026-04-26 12:07:50 HOST-05 powershell.exe Set-MpPreference -DisableRealtimeMonitoring $true

@@ -1,0 +1,365 @@
+[
+    {
+        "alert_type": "Brute Force Attempt",
+        "severity": "High",
+        "ip": "192.168.1.20",
+        "description": "192.168.1.20 generated 3 failed login attempts.",
+        "evidence": [
+            {
+                "source": "auth",
+                "timestamp": "2026-04-26 10:01:12",
+                "event_type": "failed_login",
+                "username": "admin",
+                "ip": "192.168.1.20",
+                "raw_log": "2026-04-26 10:01:12 Failed password for admin from 192.168.1.20 port 55221 ssh2"
+            },
+            {
+                "source": "auth",
+                "timestamp": "2026-04-26 10:01:45",
+                "event_type": "failed_login",
+                "username": "admin",
+                "ip": "192.168.1.20",
+                "raw_log": "2026-04-26 10:01:45 Failed password for admin from 192.168.1.20 port 55222 ssh2"
+            },
+            {
+                "source": "auth",
+                "timestamp": "2026-04-26 10:02:10",
+                "event_type": "failed_login",
+                "username": "admin",
+                "ip": "192.168.1.20",
+                "raw_log": "2026-04-26 10:02:10 Failed password for admin from 192.168.1.20 port 55223 ssh2"
+            }
+        ]
+    },
+    {
+        "alert_type": "Privileged Account Login Attempt",
+        "severity": "Medium",
+        "ip": "192.168.1.20",
+        "description": "Login attempt detected against privileged account: admin.",
+        "evidence": [
+            {
+                "source": "auth",
+                "timestamp": "2026-04-26 10:01:12",
+                "event_type": "failed_login",
+                "username": "admin",
+                "ip": "192.168.1.20",
+                "raw_log": "2026-04-26 10:01:12 Failed password for admin from 192.168.1.20 port 55221 ssh2"
+            }
+        ]
+    },
+    {
+        "alert_type": "Privileged Account Login Attempt",
+        "severity": "Medium",
+        "ip": "192.168.1.20",
+        "description": "Login attempt detected against privileged account: admin.",
+        "evidence": [
+            {
+                "source": "auth",
+                "timestamp": "2026-04-26 10:01:45",
+                "event_type": "failed_login",
+                "username": "admin",
+                "ip": "192.168.1.20",
+                "raw_log": "2026-04-26 10:01:45 Failed password for admin from 192.168.1.20 port 55222 ssh2"
+            }
+        ]
+    },
+    {
+        "alert_type": "Privileged Account Login Attempt",
+        "severity": "Medium",
+        "ip": "192.168.1.20",
+        "description": "Login attempt detected against privileged account: admin.",
+        "evidence": [
+            {
+                "source": "auth",
+                "timestamp": "2026-04-26 10:02:10",
+                "event_type": "failed_login",
+                "username": "admin",
+                "ip": "192.168.1.20",
+                "raw_log": "2026-04-26 10:02:10 Failed password for admin from 192.168.1.20 port 55223 ssh2"
+            }
+        ]
+    },
+    {
+        "alert_type": "Privileged Account Login Attempt",
+        "severity": "Medium",
+        "ip": "10.0.0.5",
+        "description": "Login attempt detected against privileged account: root.",
+        "evidence": [
+            {
+                "source": "auth",
+                "timestamp": "2026-04-26 10:05:44",
+                "event_type": "failed_login",
+                "username": "root",
+                "ip": "10.0.0.5",
+                "raw_log": "2026-04-26 10:05:44 Failed password for root from 10.0.0.5 port 60111 ssh2"
+            }
+        ]
+    },
+    {
+        "alert_type": "SQL Injection Attempt",
+        "severity": "High",
+        "ip": "192.168.1.50",
+        "description": "Possible SQL injection pattern detected in web request.",
+        "evidence": [
+            {
+                "source": "web",
+                "timestamp": "26/Apr/2026:11:01:10",
+                "event_type": "web_request",
+                "ip": "192.168.1.50",
+                "method": "GET",
+                "path": "/login.php?id=1' OR '1'='1",
+                "status_code": 200,
+                "raw_log": "192.168.1.50 - - [26/Apr/2026:11:01:10] \"GET /login.php?id=1' OR '1'='1 HTTP/1.1\" 200"
+            }
+        ]
+    },
+    {
+        "alert_type": "Reconnaissance Activity",
+        "severity": "Medium",
+        "ip": "192.168.1.50",
+        "description": "Possible web reconnaissance against sensitive paths.",
+        "evidence": [
+            {
+                "source": "web",
+                "timestamp": "26/Apr/2026:11:01:10",
+                "event_type": "web_request",
+                "ip": "192.168.1.50",
+                "method": "GET",
+                "path": "/login.php?id=1' OR '1'='1",
+                "status_code": 200,
+                "raw_log": "192.168.1.50 - - [26/Apr/2026:11:01:10] \"GET /login.php?id=1' OR '1'='1 HTTP/1.1\" 200"
+            }
+        ]
+    },
+    {
+        "alert_type": "Path Traversal Attempt",
+        "severity": "High",
+        "ip": "192.168.1.51",
+        "description": "Possible path traversal attempt detected.",
+        "evidence": [
+            {
+                "source": "web",
+                "timestamp": "26/Apr/2026:11:02:15",
+                "event_type": "web_request",
+                "ip": "192.168.1.51",
+                "method": "GET",
+                "path": "/../../etc/passwd",
+                "status_code": 404,
+                "raw_log": "192.168.1.51 - - [26/Apr/2026:11:02:15] \"GET /../../etc/passwd HTTP/1.1\" 404"
+            }
+        ]
+    },
+    {
+        "alert_type": "Reconnaissance Activity",
+        "severity": "Medium",
+        "ip": "192.168.1.52",
+        "description": "Possible web reconnaissance against sensitive paths.",
+        "evidence": [
+            {
+                "source": "web",
+                "timestamp": "26/Apr/2026:11:03:22",
+                "event_type": "web_request",
+                "ip": "192.168.1.52",
+                "method": "GET",
+                "path": "/admin",
+                "status_code": 404,
+                "raw_log": "192.168.1.52 - - [26/Apr/2026:11:03:22] \"GET /admin HTTP/1.1\" 404"
+            }
+        ]
+    },
+    {
+        "alert_type": "Reconnaissance Activity",
+        "severity": "Medium",
+        "ip": "192.168.1.52",
+        "description": "Possible web reconnaissance against sensitive paths.",
+        "evidence": [
+            {
+                "source": "web",
+                "timestamp": "26/Apr/2026:11:03:25",
+                "event_type": "web_request",
+                "ip": "192.168.1.52",
+                "method": "GET",
+                "path": "/admin/login",
+                "status_code": 404,
+                "raw_log": "192.168.1.52 - - [26/Apr/2026:11:03:25] \"GET /admin/login HTTP/1.1\" 404"
+            }
+        ]
+    },
+    {
+        "alert_type": "Reconnaissance Activity",
+        "severity": "Medium",
+        "ip": "192.168.1.52",
+        "description": "Possible web reconnaissance against sensitive paths.",
+        "evidence": [
+            {
+                "source": "web",
+                "timestamp": "26/Apr/2026:11:03:30",
+                "event_type": "web_request",
+                "ip": "192.168.1.52",
+                "method": "GET",
+                "path": "/dashboard",
+                "status_code": 404,
+                "raw_log": "192.168.1.52 - - [26/Apr/2026:11:03:30] \"GET /dashboard HTTP/1.1\" 404"
+            }
+        ]
+    },
+    {
+        "alert_type": "Command Injection Attempt",
+        "severity": "High",
+        "ip": "192.168.1.53",
+        "description": "Possible command injection pattern detected in web request.",
+        "evidence": [
+            {
+                "source": "web",
+                "timestamp": "26/Apr/2026:11:05:11",
+                "event_type": "web_request",
+                "ip": "192.168.1.53",
+                "method": "GET",
+                "path": "/search?q=;cat /etc/passwd",
+                "status_code": 200,
+                "raw_log": "192.168.1.53 - - [26/Apr/2026:11:05:11] \"GET /search?q=;cat /etc/passwd HTTP/1.1\" 200"
+            }
+        ]
+    },
+    {
+        "alert_type": "Path Traversal Attempt",
+        "severity": "High",
+        "ip": "192.168.1.53",
+        "description": "Possible path traversal attempt detected.",
+        "evidence": [
+            {
+                "source": "web",
+                "timestamp": "26/Apr/2026:11:05:11",
+                "event_type": "web_request",
+                "ip": "192.168.1.53",
+                "method": "GET",
+                "path": "/search?q=;cat /etc/passwd",
+                "status_code": 200,
+                "raw_log": "192.168.1.53 - - [26/Apr/2026:11:05:11] \"GET /search?q=;cat /etc/passwd HTTP/1.1\" 200"
+            }
+        ]
+    },
+    {
+        "alert_type": "Reconnaissance Activity",
+        "severity": "Medium",
+        "ip": "192.168.1.54",
+        "description": "Possible web reconnaissance against sensitive paths.",
+        "evidence": [
+            {
+                "source": "web",
+                "timestamp": "26/Apr/2026:11:06:20",
+                "event_type": "web_request",
+                "ip": "192.168.1.54",
+                "method": "GET",
+                "path": "/phpmyadmin",
+                "status_code": 404,
+                "raw_log": "192.168.1.54 - - [26/Apr/2026:11:06:20] \"GET /phpmyadmin HTTP/1.1\" 404"
+            }
+        ]
+    },
+    {
+        "alert_type": "Suspicious PowerShell Encoded Command",
+        "severity": "High",
+        "ip": "HOST-01",
+        "description": "Suspicious endpoint activity detected on HOST-01.",
+        "evidence": [
+            {
+                "source": "endpoint",
+                "timestamp": "2026-04-26 12:01:10",
+                "hostname": "HOST-01",
+                "command": "powershell.exe -EncodedCommand SQBFAFgA",
+                "raw_log": "2026-04-26 12:01:10 HOST-01 powershell.exe -EncodedCommand SQBFAFgA"
+            }
+        ]
+    },
+    {
+        "alert_type": "Privilege Discovery",
+        "severity": "Medium",
+        "ip": "HOST-01",
+        "description": "Suspicious endpoint activity detected on HOST-01.",
+        "evidence": [
+            {
+                "source": "endpoint",
+                "timestamp": "2026-04-26 12:02:22",
+                "hostname": "HOST-01",
+                "command": "cmd.exe whoami /priv",
+                "raw_log": "2026-04-26 12:02:22 HOST-01 cmd.exe whoami /priv"
+            }
+        ]
+    },
+    {
+        "alert_type": "Credential Dumping Indicator",
+        "severity": "Critical",
+        "ip": "HOST-02",
+        "description": "Suspicious endpoint activity detected on HOST-02.",
+        "evidence": [
+            {
+                "source": "endpoint",
+                "timestamp": "2026-04-26 12:03:40",
+                "hostname": "HOST-02",
+                "command": "powershell.exe Invoke-Mimikatz",
+                "raw_log": "2026-04-26 12:03:40 HOST-02 powershell.exe Invoke-Mimikatz"
+            }
+        ]
+    },
+    {
+        "alert_type": "Persistence Attempt",
+        "severity": "High",
+        "ip": "HOST-03",
+        "description": "Suspicious endpoint activity detected on HOST-03.",
+        "evidence": [
+            {
+                "source": "endpoint",
+                "timestamp": "2026-04-26 12:04:55",
+                "hostname": "HOST-03",
+                "command": "reg.exe add HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+                "raw_log": "2026-04-26 12:04:55 HOST-03 reg.exe add HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Run"
+            }
+        ]
+    },
+    {
+        "alert_type": "Ransomware Behavior",
+        "severity": "Critical",
+        "ip": "HOST-04",
+        "description": "Suspicious endpoint activity detected on HOST-04.",
+        "evidence": [
+            {
+                "source": "endpoint",
+                "timestamp": "2026-04-26 12:05:30",
+                "hostname": "HOST-04",
+                "command": "vssadmin.exe Delete Shadows /All /Quiet",
+                "raw_log": "2026-04-26 12:05:30 HOST-04 vssadmin.exe Delete Shadows /All /Quiet"
+            }
+        ]
+    },
+    {
+        "alert_type": "Ransomware Behavior",
+        "severity": "Critical",
+        "ip": "HOST-04",
+        "description": "Suspicious endpoint activity detected on HOST-04.",
+        "evidence": [
+            {
+                "source": "endpoint",
+                "timestamp": "2026-04-26 12:06:15",
+                "hostname": "HOST-04",
+                "command": "cipher.exe /w:C:\\",
+                "raw_log": "2026-04-26 12:06:15 HOST-04 cipher.exe /w:C:\\"
+            }
+        ]
+    },
+    {
+        "alert_type": "Defender Disabled",
+        "severity": "Critical",
+        "ip": "HOST-05",
+        "description": "Suspicious endpoint activity detected on HOST-05.",
+        "evidence": [
+            {
+                "source": "endpoint",
+                "timestamp": "2026-04-26 12:07:50",
+                "hostname": "HOST-05",
+                "command": "powershell.exe Set-MpPreference -DisableRealtimeMonitoring $true",
+                "raw_log": "2026-04-26 12:07:50 HOST-05 powershell.exe Set-MpPreference -DisableRealtimeMonitoring $true"
+            }
+        ]
+    }
+]
